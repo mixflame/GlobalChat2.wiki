@@ -1,4 +1,3 @@
-
 PROTOCOL
 
 seperator: ::!!::
@@ -42,10 +41,12 @@ buffer - the scrollback
 HANDLES::!!::handles
 handles - the handles online
 
+JOIN::!!::handle
+handle - who just joined
+
 LEAVE::!!::handle
 handle - who just exited
 
 SAY::!!::handle::!!::message
 handle - who said it
 message - what was said
-
