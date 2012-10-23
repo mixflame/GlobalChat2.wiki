@@ -1,1 +1,1 @@
-Welcome to the GlobalChat2 wiki!
+https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChat-Protocol
