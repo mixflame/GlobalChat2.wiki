@@ -10,5 +10,4 @@
 * Mobile
 * Crossplatform
 * No slash commands ever (precludes from sending a path ie /usr/bin/local. Most. Annoying. Thing. In. IRC.)
-* Nothing even remotely annoying from IRC but all the good stuff
 * Biggest most important one: REFUSAL TO USE ANNOYING SOFTWARE. Things that can be annoying: Large codebase with many unused features. Annoying "features" like slapping people with trouts. Overuse or misuse of UI components or dialog boxes. Annoyingly tracking my location or data or doing 90 million other things than the main purpose of the program. It's unacceptable for users and thus, it is not a GC2 design ideal.
