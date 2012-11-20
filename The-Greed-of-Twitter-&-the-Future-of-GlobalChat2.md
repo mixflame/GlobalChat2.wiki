@@ -1,6 +1,6 @@
-http://www.zdnet.com/twitters-changing-mindset-weve-only-got-ourselves-to-blame-7000007676/
-
 You may be familiar with the 100,000 user cap set by Twitter Inc for 3rd party clients like TweetBot, TweetDeck, etc.
+
+If not, you can see this article http://www.zdnet.com/twitters-changing-mindset-weve-only-got-ourselves-to-blame-7000007676/
 
 This reminds me how GlobalChat is smart not to attach itself to Twitter like those other developers did. Instead the creator of GC2 sought to build something new from the bottom up -- it is more risky but the payoff could be even bigger.
 
