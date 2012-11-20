@@ -10,7 +10,7 @@ GlobalChat2 Inc., if it were to even exist, offers no such potential. Like IRC, 
 
 Being completely open source, developers can build off the GC2 platform and protocol with ease, tying in their favorite web application stacks or client technologies. You're just a ruby-stone's throw away so it's easy.
 
-All the features of Twitter itself could be adapted into the GC2 platform, using tech similar to the Nexus MSL (... a simple rails app, like Twitter is) if so desired, but hopefully so long as twitter doesn't keep shooting itself in the foot, it will stick around.
+Twitter itself could be adapted into the GC2 platform, using a backend server like Rails, and the developer encourages anyone to make these type of modifications. GC2 however, is not based on the Twitter platform.
 
 The fact remains that the people have seen the internet and will go wherever it is open and connected. GC2 is headed towards being that messiah in a huge way and we can only be grateful that it is being born in an era where such technologies as Twitter exist for GC2 to swell from... just like Twitter swelled from the advent of Rails.
 
