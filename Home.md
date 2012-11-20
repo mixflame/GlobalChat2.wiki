@@ -8,8 +8,6 @@ Alternative Chat Technologies
 
 ### **Recommended**
 
-## [GC2 Design Goals](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChat2-Design-Goals)
-
-## [Protocol Specification](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChat2-Protocol)
-
-## [About GlobalChatNet](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChatNet)
+* [GC2 Design Goals](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChat2-Design-Goals)
+* [Protocol Specification](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChat2-Protocol)
+* [About GlobalChatNet](https://github.com/jsilverMDX/GlobalChat2/wiki/GlobalChatNet)
