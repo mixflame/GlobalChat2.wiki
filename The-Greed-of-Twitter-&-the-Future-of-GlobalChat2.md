@@ -6,7 +6,7 @@ This reminds me how GlobalChat is smart not to attach itself to Twitter like tho
 
 But this article wants more to be about the future of GlobalChat, and not necessarily the hypocrisy of Twitter Inc, a company built directly upon open technologies who is now hurting the very same audience that it grew from (developers).
 
-GlobalChat2 Inc., if it were to even exist, offers no such potential. Like IRC, or even Palace, GC2 uses its own protocol and speaks over TCP/IP, not a rails application RX/TX'ing HTTP packets and living on a linux cluster.
+GlobalChat2 Inc., if it were ever to exist, offers no such potential. Like IRC, or even Palace, GC2 uses its own protocol and speaks over TCP/IP, not a rails application RX/TX'ing HTTP packets and living on a linux cluster.
 
 Being completely open source, developers can build off the GC2 platform and protocol with ease, tying in their favorite web application stacks or client technologies. You're just a ruby-stone's throw away so it's easy.
 
