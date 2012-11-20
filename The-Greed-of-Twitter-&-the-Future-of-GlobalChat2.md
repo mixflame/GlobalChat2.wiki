@@ -17,3 +17,5 @@ The fact remains that the people have seen the internet and will go wherever it 
 Until the people can control their own servers, or server becomes meaningless because it's just a giant decentralized web (BitTorrent), greed will inevitably take hold -- even in a super-limited chat app like Twitter.
 
 GC2 appears to be taking everything we love about IRC, while providing the people with power to create and modify servers right from manipulation of the short amount of code, written in the easiest, most powerful computer language in the world.
+
+>What do we do about it now? If you just look at the "right" thing to do, it should be turned into a protocol, opened up, open sourced, and gifted to mankind. Just forget about the billions and billions of dollars on the table.
