@@ -16,6 +16,7 @@ handle - your name
 password - optional password to get a chat_token
 
 [optional]
+
 GETHANDLES::!!::chat_token
 handles - online handles
 
@@ -26,10 +27,12 @@ MESSAGE::!!::message::!!::chat_token
 message - what to say
 
 [optional]
+
 SIGNOFF::!!::chat_token
 exit the system.. should be able to detect and close a dead handle...
 
 [optional but used after 2.0]
+
 PING::!!::chat_token
 Register a Ping with the server, tell the server that you wanna use connection management
 
@@ -57,5 +60,6 @@ handle - who said it
 message - what was said
 
 [mandatory after 3.0 with disconnect detection]
+
 PONG::!!::handles
 handles - the handles online
