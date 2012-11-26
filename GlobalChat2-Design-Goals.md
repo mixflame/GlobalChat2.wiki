@@ -1,4 +1,4 @@
-* No Trolling Features (cut: KICK, BAN, AKILL, KLINE, GLINE, etc)
+* Minimalist IRC design (Cut most commands and non-chat related features)
 * Emphasis on Modern Design and NewUserFriendlynessish (cut: TOPIC, CHANNEL, low level server info, PING/PONGing, MOTD, operators, voiced users, channel modes, user modes, server bots)
 * Use of as few Opcodes as possible (entire protocol is >10 commands)
 * Availability of advanced chatting features (bouncerless persistent scrollback, multi-line pasting in a single line)
