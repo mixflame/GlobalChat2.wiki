@@ -1,3 +1,5 @@
+jsilverman2: the main mission of GC is to remove every annoying feature of IRC while keeping all of the good ones and adding a few more that were never there by fixing "design" limitations etc
+
 * Minimalist IRC design (Cut most commands and non-chat related features)
 * Emphasis on Modern Design and NewUserFriendlynessish (cut: TOPIC, CHANNEL, low level server info, PING/PONGing, MOTD, operators, voiced users, channel modes, user modes, server bots)
 * Use of as few Opcodes as possible (entire protocol is >10 commands)
