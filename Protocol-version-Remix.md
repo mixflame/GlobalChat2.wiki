@@ -22,7 +22,9 @@ SIGNOFF::!!::chat_token exit the system.. should be able to detect and close a d
 
 PING::!!::chat_token Register a Ping with the server, tell the server that you wanna use connection management Opt-in
 
-PUBKEY::!!::public_key::!!::chat_token Tell the server your public key, to use when sending messages to you
+PUBKEY::!!::public_key::!!::chat_token Tell the server your public key, so it can be shared
+
+PRIVMSG::!!::handle::!!::message::!!::chat_token Send a private, E2E encrypted message to a user
 
 TO CLIENT
 
@@ -39,3 +41,7 @@ LEAVE::!!::handle handle - who just exited
 SAY::!!::handle::!!::message handle - who said it message - what was said
 
 PONG::!!::handles handles - the handles online
+
+PUBKEY::!!::public_key::!!::handle which public key to use for sending encrypted PRIVMSGs to this handle
+
+WHISPER::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypted with their public key
