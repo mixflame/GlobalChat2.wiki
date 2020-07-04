@@ -26,6 +26,8 @@ PUBKEY::!!::public_key::!!::chat_token Tell the server your public key, so it ca
 
 PRIVMSG::!!::handle::!!::message::!!::chat_token Send a private, E2E encrypted message to a user
 
+GETPUBKEYS::!!::chat_token Get all users public keys
+
 TO CLIENT
 
 TOKEN::!!::chat_token::!::handle chat_token - your chat token, used to talk handle - your handle on the server
