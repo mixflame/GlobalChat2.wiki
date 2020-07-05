@@ -46,4 +46,4 @@ PONG::!!::handles handles - the handles online
 
 PUBKEY::!!::public_key::!!::handle which public key to use for sending encrypted PRIVMSGs to this handle
 
-WHISPER::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypted with their public key
+PRIVMSG::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypted with their public key
