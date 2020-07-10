@@ -47,3 +47,5 @@ PONG::!!::handles handles - the handles online
 PUBKEY::!!::public_key::!!::handle which public key to use for sending encrypted PRIVMSGs to this handle
 
 PRIVMSG::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypted with their public key
+
+CANVAS::!!::canvas_size (ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed)
