@@ -1,12 +1,12 @@
 PROTOCOL
 
-seperator: ::!!::
+seperator: `"::!!::"`
 
 all messages have a chat_token to help identify the sender
 
-all commands are \00 (null byte) terminated
+all commands are `"\0"` (null byte) terminated
 
-any arrays returned are \n (newline) delimited
+any arrays returned are `"\n"` (new line) delimited
 
 TO SERVER
 
