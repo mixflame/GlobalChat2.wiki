@@ -10,45 +10,83 @@ any arrays returned are \n (newline) delimited
 
 TO SERVER
 
-SIGNON::!!::handle::!!::password handle - your name password - optional password to get a chat_token
+`SIGNON::!!::handle::!!::password`
 
-GETHANDLES::!!::chat_token handles - online handles
+login as your handle with an optional server password
 
-GETBUFFER::!!::chat_token return the scrollback in text or a blank string if disabled
+`GETHANDLES::!!::chat_token`
 
-MESSAGE::!!::message::!!::chat_token message - what to say
+ask the server to send me the currently online handles
 
-SIGNOFF::!!::chat_token exit the system.. should be able to detect and close a dead handle...
+`GETBUFFER::!!::chat_token`
 
-PING::!!::chat_token Register a Ping with the server, tell the server that you wanna use connection management Opt-in
+ask the server to return the scrollback in text (BUFFER message) or a blank string if disabled
 
-PUBKEY::!!::public_key::!!::chat_token Tell the server your public key, so it can be shared
+`MESSAGE::!!::message::!!::chat_token`
 
-PRIVMSG::!!::handle::!!::message::!!::chat_token Send a private, E2E encrypted message to a user
+send a global message to everyone in the server
 
-GETPUBKEYS::!!::chat_token Get all users public keys
+`SIGNOFF::!!::chat_token`
+
+exit the system.. not necessary to be removed from server
+
+`PING::!!::chat_token`
+
+PING/PONG mechanism, keeps connection alive and helps with autoreconnect
+
+`PUBKEY::!!::public_key::!!::chat_token`
+
+Tell the server your public key, so it can be shared (public_key is Base64 encoded)
+
+`PRIVMSG::!!::handle::!!::message::!!::chat_token`
+
+Send a private, E2E encrypted message to a user (ChaChaPoly)
+
+`GETPUBKEYS::!!::chat_token`
+
+Request to be sent all users public keys for private messaging
 
 TO CLIENT
 
-TOKEN::!!::chat_token::!::handle chat_token - your chat token, used to talk handle - your handle on the server
+`TOKEN::!!::chat_token::!::handle::!!::server_name`
 
-BUFFER::!!::buffer buffer - the scrollback
+a response to SIGNON, gets your chat token, a random token used to send commands to the server that identifies you, and also returns your handle and the current server name
 
-HANDLES::!!::handles handles - the handles online
+`BUFFER::!!::buffer`
 
-JOIN::!!::handle handle - who just joined
+a response to GETBUFFER, this returns the chat log for buffer replay
 
-LEAVE::!!::handle handle - who just exited
+`HANDLES::!!::handles`
 
-SAY::!!::handle::!!::message handle - who said it message - what was said
+a response to GETHANDLES, gets the handles online
 
-PONG::!!::handles handles - the handles online
+`JOIN::!!::handle`
 
-PUBKEY::!!::public_key::!!::handle which public key to use for sending encrypted PRIVMSGs to this handle
+a join message, handle just joined
 
-PRIVMSG::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypted with their public key
+`LEAVE::!!::handle` 
 
-CANVAS::!!::canvas_size (ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed)
+a leave message, saying handle just exited
+
+`SAY::!!::handle::!!::message`
+
+a public (global) chat message from handle
+
+`PONG::!!::handles`
+
+response to PING, contains the currently online handles
+
+`PUBKEY::!!::public_key::!!::handle `
+
+which public key to use for sending encrypted PRIVMSGs to this handle (public_key is Base64 encoded)
+
+`PRIVMSG::!!::handle::!!::encypted_message `
+
+sent to client when PRIVMSG'd, encrypted with their public key
+
+`CANVAS::!!::canvas_size`
+
+(ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed)
 
 `POINT::!!::x::!!::y::!!::mouse_is_dragging::!!::red::!!::green::!!::blue::!!::line_width::!!::username`
 
