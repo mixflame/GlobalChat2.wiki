@@ -1,4 +1,4 @@
-PROTOCOL
+GlobalChat Protocol
 
 seperator: `"::!!::"`
 
