@@ -1,4 +1,3 @@
-```
 PROTOCOL
 
 seperator: ::!!::
@@ -51,5 +50,6 @@ PRIVMSG::!!::handle::!!::encypted_message sent to client when PRIVMSG'd, encrypt
 
 CANVAS::!!::canvas_size (ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed)
 
-POINT::!!::x::!!::y::!!::mouse_is_dragging::!!::red::!!::green::!!::blue::!!::line_width::!!::username Add the point at x,y to canvas, connecting to last point is mouse_is_dragging is true, setting the color RGB(red, green, blue) and line width Int(line_width) to the canvas in username's layers and redraw
-```
+`POINT::!!::x::!!::y::!!::mouse_is_dragging::!!::red::!!::green::!!::blue::!!::line_width::!!::username`
+
+Add the point at x,y to canvas, connecting to last point is mouse_is_dragging is true, setting the color RGB(red, green, blue) and line width Int(line_width) to the canvas in username's layers and redraw
