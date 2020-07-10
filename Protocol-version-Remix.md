@@ -46,6 +46,10 @@ Send a private, E2E encrypted message to a user (ChaChaPoly)
 
 Request to be sent all users public keys for private messaging
 
+`POINT::!!::x::!!::y::!!::mouse_is_dragging::!!::red::!!::green::!!::blue::!!::line_width::!!::chat_token`
+
+Tell the server about a point you just drew, so it can be saved and replayed to recreate the drawing
+
 TO CLIENT
 
 `TOKEN::!!::chat_token::!::handle::!!::server_name`
