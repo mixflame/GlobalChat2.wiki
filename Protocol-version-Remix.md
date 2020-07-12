@@ -50,6 +50,10 @@ Request to be sent all users public keys for private messaging
 
 Tell the server about a point you just drew, so it can be saved and replayed to recreate the drawing
 
+`GETPOINTS::!!::chat_token`
+
+Tell the server to pack up all it's points and send to you (for global draw replay)
+
 TO CLIENT
 
 `TOKEN::!!::chat_token::!::handle::!!::server_name`
