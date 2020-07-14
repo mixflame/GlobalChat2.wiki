@@ -92,9 +92,9 @@ which public key to use for sending encrypted PRIVMSGs to this handle (public_ke
 
 sent to client when PRIVMSG'd, encrypted with their public key
 
-`CANVAS::!!::canvas_size`
+`CANVAS::!!::canvas_size::!!::num_of_points`
 
-(ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed)
+(ie 1280x800) Open a shared drawing window on user's screen or just set the size and let them open later (size is fixed). num_of_points refers to how many points you will be sent
 
 `POINT::!!::x::!!::y::!!::mouse_is_dragging::!!::red::!!::green::!!::blue::!!::line_width::!!::username`
 
