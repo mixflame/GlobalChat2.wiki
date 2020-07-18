@@ -118,7 +118,7 @@ sent to client when PRIVMSG'd, encrypted with their public key
 
 Add the point at x,y to canvas, connecting to last point is mouse_is_dragging is true, setting the color RGB(red, green, blue) and line width Int(line_width) to the canvas in username's layers and redraw
 
-`CLEARCANVAS`
+`CLEARCANVAS::!!::handle_who_cleared`
 
 clear the canvas for this server
 
