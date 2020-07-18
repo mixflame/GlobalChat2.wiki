@@ -54,6 +54,22 @@ Tell the server about a point you just drew, so it can be saved and replayed to 
 
 Tell the server to pack up all it's points and send to you (for global draw replay)
 
+`CLEARCANVAS::!!::chat_token`
+
+admin only, clear the server's canvas and the clients canvases permanently
+
+`DELETELAYERS::!!::handle::!!::chat_token`
+
+admin only, delete the user's layers from the server and clients
+
+`BAN::!!::handle::!!::chat_token`
+
+admin only, ban the user's IP from the server
+
+`UNBAN::!!::handle::!!::chat_token`
+
+admin only, unban the user's IP from the server
+
 ---
 
 TO CLIENT
