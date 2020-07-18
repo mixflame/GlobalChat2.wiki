@@ -54,6 +54,8 @@ Tell the server about a point you just drew, so it can be saved and replayed to 
 
 Tell the server to pack up all it's points and send to you (for global draw replay)
 
+---
+
 TO CLIENT
 
 `TOKEN::!!::chat_token::!::handle::!!::server_name`
