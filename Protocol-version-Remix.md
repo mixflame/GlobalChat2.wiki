@@ -70,6 +70,10 @@ admin only, ban the user's IP from the server
 
 admin only, unban the user's IP from the server
 
+`KEY::!!::public_key`
+
+tell the server your public key (to secure the socket)
+
 ---
 
 TO CLIENT
@@ -125,3 +129,7 @@ clear the canvas for this server
 `DELETELAYERS::!!::handle`
 
 delete the layers for this handle locally and redraw
+
+`KEY::!!::public_key`
+
+tell the client the server's public key, to use for encrypting messages to the server
